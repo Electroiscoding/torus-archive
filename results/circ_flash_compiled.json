@@ -1,0 +1,63 @@
+{
+  "model": "CircFlashIPCLM (torch.compile)",
+  "params": 47440000,
+  "train_stats": {
+    "duration_s": 64.773,
+    "total_tokens": 32768000,
+    "tok_per_s": 505887.3,
+    "mean_watts": 722.39,
+    "peak_watts": 753.0,
+    "total_joules": 46791.5,
+    "kj_per_1m_tok": 1.43,
+    "usd_per_1m_tok": 0.00109,
+    "num_power_samples": 236
+  },
+  "val_eval_overhead_s": 5.681,
+  "peak_vram_gb": 24.682,
+  "final_val_loss": 4.9779,
+  "final_val_ppl": 145.17,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9145,
+      "val_loss": 10.7837,
+      "val_ppl": 48230.06
+    },
+    {
+      "step": 100,
+      "train_loss": 6.6458,
+      "val_loss": 6.7823,
+      "val_ppl": 882.12
+    },
+    {
+      "step": 250,
+      "train_loss": 5.7663,
+      "val_loss": 5.9444,
+      "val_ppl": 381.62
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2751,
+      "val_loss": 5.366,
+      "val_ppl": 214.0
+    },
+    {
+      "step": 750,
+      "train_loss": 5.0276,
+      "val_loss": 5.0989,
+      "val_ppl": 163.85
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.8775,
+      "val_loss": 4.9779,
+      "val_ppl": 145.17
+    }
+  ],
+  "online_same_passage_adaptation": {
+    "pre_adapt_loss": 4.7535,
+    "pre_adapt_ppl": 115.99,
+    "post_adapt_loss": 4.7525,
+    "post_adapt_ppl": 115.88
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "model": "CircFlashIPCLM (circ_flash_ipc)",
+  "params": 47440000,
+  "train_stats": {
+    "duration_s": 82.018,
+    "total_tokens": 32768000,
+    "tok_per_s": 399520.7,
+    "mean_watts": 747.0,
+    "peak_watts": 754.0,
+    "total_joules": 61267.9,
+    "kj_per_1m_tok": 1.87,
+    "usd_per_1m_tok": 0.00138,
+    "num_power_samples": 296
+  },
+  "val_eval_overhead_s": 4.776,
+  "peak_vram_gb": 26.508,
+  "final_val_loss": 4.9603,
+  "final_val_ppl": 142.63,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9315,
+      "val_loss": 10.81,
+      "val_ppl": 49513.41
+    },
+    {
+      "step": 100,
+      "train_loss": 6.6006,
+      "val_loss": 6.7469,
+      "val_ppl": 851.39
+    },
+    {
+      "step": 250,
+      "train_loss": 5.7675,
+      "val_loss": 5.9284,
+      "val_ppl": 375.54
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2707,
+      "val_loss": 5.3545,
+      "val_ppl": 211.57
+    },
+    {
+      "step": 750,
+      "train_loss": 5.0115,
+      "val_loss": 5.0837,
+      "val_ppl": 161.37
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.8588,
+      "val_loss": 4.9603,
+      "val_ppl": 142.63
+    }
+  ],
+  "inference_stats": {
+    "duration_s": 1.441,
+    "total_tokens": 192,
+    "tok_per_s": 133.2,
+    "mean_watts": 220.15,
+    "peak_watts": 245.0,
+    "total_joules": 317.3,
+    "kj_per_1m_tok": 1652.82,
+    "usd_per_1m_tok": 4.15008,
+    "num_power_samples": 10
+  },
+  "early_exit_inference_stats": {
+    "duration_s": 0.714,
+    "total_tokens": 192,
+    "tok_per_s": 268.8,
+    "mean_watts": 237.43,
+    "peak_watts": 251.0,
+    "total_joules": 169.6,
+    "kj_per_1m_tok": 883.38,
+    "usd_per_1m_tok": 2.05665,
+    "num_power_samples": 6,
+    "early_exit_rate": 0.536
+  },
+  "online_adaptation": {
+    "pre_adapt_loss": 4.9883,
+    "pre_adapt_ppl": 146.68,
+    "post_adapt_loss": 5.0111,
+    "post_adapt_ppl": 150.07
+  },
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that these models of the study can be used as a framework for which individuals who have not received at all with the data on the data.\nThe study, therefore, is a tool that allows the analysis to help students from using an effective technology program to enhance and reduce risk of cancer. In addition, if a teacher in"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that a \"hot\" protein can spread out at a low temperature.\nThe American National Center for Environmental Research and the International Academy\u2019s Department of Agriculture, led by the U.S. Department of Agriculture Research, a team of researchers, and the University of California and Dr. Michael K. King, a former"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, a process that allows the brain to operate.\nWhen a person is unable to understand and manipulate the nerve, it is not necessary to use the inner ear to identify the brain and organs. The brain is able to determine the body's functioning.\nThe cells and the neurons are usually involved in brain cells for example,"
+    }
+  ]
+}

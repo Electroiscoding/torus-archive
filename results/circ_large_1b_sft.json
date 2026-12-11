@@ -1,0 +1,26 @@
+{
+  "sft_steps": 400,
+  "sft_tokens": 8715517,
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that AI can be trained to predict the likelihood of a given event based on its accuracy and relevance, even if it is not explicitly programmed.\n\nIn summary, predictive coding involves analyzing large amounts of data to identify patterns and make predictions about future events based on historical data. This approach offers numerous benefits for businesses, including improved efficiency, cost savings, and better decision-making capabilities."
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that the Earth's atmosphere contains a large amount of carbon dioxide.\n\nThe discovery was made possible by the work of researchers at NASA's Goddard Space Flight Center in Greenbelt, Maryland, who developed the technology and made significant improvements to its technique. The team, led by Dr. Steven G. Martin, worked on developing the first-ever artificial atmosphere detection system, which is currently being used for research on climate change.\n\nThe system was designed to detect carbon dioxide emissions from"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, you need to have the following features:\n\n1. **Luminous eye color and size**: A deep learning algorithm can be trained on a large dataset of images with various colors, sizes, and sizes. This will provide insights into the image's structure, color saturation, and other variables that affect its performance. \n2. **Dense layer architecture**: The neural network is used to train the model in order to learn how the data is organized and used"
+    },
+    {
+      "prompt": "Explain why photosynthesis is essential for life on Earth:",
+      "output": "Explain why photosynthesis is essential for life on Earth:\n\n1. Photosynthesis: This process converts sunlight and carbon dioxide into chemical energy that can be used to produce food, water, and other vital resources. \n2. Oxygen: Oxygen is a component of the oxygen-rich blood of living organisms. It is important for respiration because it helps regulate body temperature by releasing oxygen from the air. \n3. Carbon dioxide (CO2) and water (O2) are essential for life on Earth as"
+    },
+    {
+      "prompt": "The main difference between renewable and non-renewable energy is that",
+      "output": "The main difference between renewable and non-renewable energy is that both are clean, renewable sources of energy.\n\nRenewable energy refers to the process of converting sunlight into electricity through a process called photovoltaic (PV). This converts sunlight rays into electricity, which can be used for lighting, heating, or other purposes. In contrast, non-renewable energy is generated from fossil fuels that are not renewable, and it cannot be converted back to energy in the form of heat or light.\n\nRenewable"
+    }
+  ]
+}

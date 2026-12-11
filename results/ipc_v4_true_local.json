@@ -1,0 +1,85 @@
+{
+  "model": "CausalIPCLMv2 (ipc_v4_true_local)",
+  "params": 51454464,
+  "gamma_x": 0.5,
+  "skip_alpha": 0.0,
+  "n_settle": 1,
+  "train_stats": {
+    "duration_s": 95.815,
+    "total_tokens": 32768000,
+    "tok_per_s": 341992.2,
+    "mean_watts": 748.76,
+    "peak_watts": 756.0,
+    "total_joules": 71742.5,
+    "kj_per_1m_tok": 2.19,
+    "usd_per_1m_tok": 0.00162,
+    "num_power_samples": 348
+  },
+  "val_eval_overhead_s": 4.699,
+  "peak_vram_gb": 19.915,
+  "final_val_loss": 5.0881,
+  "final_val_ppl": 162.08,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9037,
+      "val_loss": 10.8167,
+      "val_ppl": 49847.21
+    },
+    {
+      "step": 100,
+      "train_loss": 6.8795,
+      "val_loss": 7.0005,
+      "val_ppl": 1097.22
+    },
+    {
+      "step": 250,
+      "train_loss": 5.8974,
+      "val_loss": 6.0746,
+      "val_ppl": 434.69
+    },
+    {
+      "step": 500,
+      "train_loss": 5.3736,
+      "val_loss": 5.4676,
+      "val_ppl": 236.89
+    },
+    {
+      "step": 750,
+      "train_loss": 5.1419,
+      "val_loss": 5.2014,
+      "val_ppl": 181.52
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.9857,
+      "val_loss": 5.0881,
+      "val_ppl": 162.08
+    }
+  ],
+  "inference_stats": {
+    "duration_s": 1.431,
+    "total_tokens": 192,
+    "tok_per_s": 134.2,
+    "mean_watts": 218.54,
+    "peak_watts": 246.0,
+    "total_joules": 312.7,
+    "kj_per_1m_tok": 1628.74,
+    "usd_per_1m_tok": 4.11975,
+    "num_power_samples": 10
+  },
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that these models of the application can be used to solve the effect of an understanding of the problem, and with the ability to identify the functions of the system for the development of a new system.\nOne of the first possible types of data into a system is to be used in the development of a new technology. The data"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that \u201cthe world\u201d in Japan at the beginning of 2011 could be \u2014 the world\u2019s largest in the globe\u2019.\nThe \u201cfirst anniversary of all Earth\u201d, also called \u201cthe first thing to be?\u201d\nIn the late 1960s, where the last couple of"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, a small group of students have developed a new protocol for creating different types of processes. It is also necessary to use the same method as an \u201ctreating\u201d, especially with a single group. For example, in the US, the user\u2019s degree of data technology has been applied to data collection and"
+    }
+  ]
+}

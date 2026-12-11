@@ -1,0 +1,20 @@
+{
+  "model_type": "torus",
+  "architectures": ["CircFlashIPCLM"],
+  "vocab_size": 50304,
+  "tokenizer": "tiktoken/gpt2 (50257 base + padding to 50304)",
+  "d_model": 1536,
+  "n_unique_blocks": 10,
+  "n_loops": 2,
+  "effective_layers": 20,
+  "n_heads": 24,
+  "d_ff": 4096,
+  "max_seq_len": 1024,
+  "gamma_x": 0.9,
+  "params": 360445440,
+  "dtype": "bfloat16",
+  "training_tokens": 7208960000,
+  "sft_tokens": 8715517,
+  "val_loss_pre_sft": 2.8738,
+  "val_ppl_pre_sft": 17.7
+}

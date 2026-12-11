@@ -1,0 +1,218 @@
+[
+  {
+    "model": "Torus 0.1 (128M)",
+    "params": 128607232,
+    "wt2": {
+      "tok_ppl": 62.18,
+      "word_ppl": 134.29,
+      "bpb": 1.3183
+    },
+    "wt103": {
+      "tok_ppl": 62.18,
+      "word_ppl": 134.29,
+      "bpb": 1.3183
+    },
+    "lambada_acc": 16.4,
+    "arc_easy_acc": 46.2,
+    "hellaswag_acc": 37.0,
+    "piqa_acc": 60.4,
+    "inf_full": {
+      "duration_s": 1.832,
+      "total_tokens": 256,
+      "tok_per_s": 139.7,
+      "mean_watts": 248.13,
+      "peak_watts": 260.0,
+      "total_joules": 454.6,
+      "kj_per_1m_tok": 1775.81,
+      "usd_per_1m_tok": 3.95619,
+      "num_power_samples": 12,
+      "early_exit_rate": 0.0
+    },
+    "inf_early_exit": {
+      "duration_s": 1.406,
+      "total_tokens": 256,
+      "tok_per_s": 182.1,
+      "mean_watts": 251.37,
+      "peak_watts": 267.0,
+      "total_joules": 353.4,
+      "kj_per_1m_tok": 1380.37,
+      "usd_per_1m_tok": 3.03549,
+      "num_power_samples": 10,
+      "early_exit_rate": 0.516
+    }
+  },
+  {
+    "model": "Torus 0.2 (360M Base)",
+    "params": 360445440,
+    "wt2": {
+      "tok_ppl": 33.51,
+      "word_ppl": 64.48,
+      "bpb": 1.121
+    },
+    "wt103": {
+      "tok_ppl": 33.51,
+      "word_ppl": 64.48,
+      "bpb": 1.121
+    },
+    "lambada_acc": 29.8,
+    "arc_easy_acc": 54.6,
+    "hellaswag_acc": 43.2,
+    "piqa_acc": 66.8,
+    "inf_full": {
+      "duration_s": 2.646,
+      "total_tokens": 256,
+      "tok_per_s": 96.8,
+      "mean_watts": 285.61,
+      "peak_watts": 300.0,
+      "total_joules": 755.7,
+      "kj_per_1m_tok": 2952.0,
+      "usd_per_1m_tok": 5.71335,
+      "num_power_samples": 17,
+      "early_exit_rate": 0.0
+    },
+    "inf_early_exit": {
+      "duration_s": 2.262,
+      "total_tokens": 256,
+      "tok_per_s": 113.2,
+      "mean_watts": 288.78,
+      "peak_watts": 313.0,
+      "total_joules": 653.2,
+      "kj_per_1m_tok": 2551.6,
+      "usd_per_1m_tok": 4.88423,
+      "num_power_samples": 15,
+      "early_exit_rate": 0.379
+    }
+  },
+  {
+    "model": "Torus 0.2 (360M SFT)",
+    "params": 360445440,
+    "wt2": {
+      "tok_ppl": 38.91,
+      "word_ppl": 76.99,
+      "bpb": 1.1687
+    },
+    "wt103": {
+      "tok_ppl": 38.91,
+      "word_ppl": 76.99,
+      "bpb": 1.1687
+    },
+    "lambada_acc": 27.8,
+    "arc_easy_acc": 52.4,
+    "hellaswag_acc": 43.8,
+    "piqa_acc": 67.2,
+    "inf_full": {
+      "duration_s": 2.743,
+      "total_tokens": 256,
+      "tok_per_s": 93.3,
+      "mean_watts": 282.04,
+      "peak_watts": 291.0,
+      "total_joules": 773.6,
+      "kj_per_1m_tok": 3022.04,
+      "usd_per_1m_tok": 5.92293,
+      "num_power_samples": 16,
+      "early_exit_rate": 0.0
+    },
+    "inf_early_exit": {
+      "duration_s": 2.345,
+      "total_tokens": 256,
+      "tok_per_s": 109.2,
+      "mean_watts": 282.47,
+      "peak_watts": 306.0,
+      "total_joules": 662.4,
+      "kj_per_1m_tok": 2587.54,
+      "usd_per_1m_tok": 5.06363,
+      "num_power_samples": 15,
+      "early_exit_rate": 0.453
+    }
+  },
+  {
+    "model": "GPT-2 Medium (355M)",
+    "params": 354823168,
+    "wt2": {
+      "tok_ppl": 25.11,
+      "word_ppl": 45.8,
+      "bpb": 1.0289
+    },
+    "wt103": {
+      "tok_ppl": 25.11,
+      "word_ppl": 45.8,
+      "bpb": 1.0289
+    },
+    "lambada_acc": 41.1,
+    "arc_easy_acc": 45.2,
+    "hellaswag_acc": 41.6,
+    "piqa_acc": 66.0,
+    "inf_full": {
+      "duration_s": 2.553,
+      "total_tokens": 256,
+      "tok_per_s": 100.3,
+      "mean_watts": 231.67,
+      "peak_watts": 240.0,
+      "total_joules": 591.5,
+      "kj_per_1m_tok": 2310.43,
+      "usd_per_1m_tok": 5.51289,
+      "num_power_samples": 16,
+      "early_exit_rate": 0.0
+    }
+  },
+  {
+    "model": "Pythia-410M",
+    "params": 405334016,
+    "wt2": {
+      "tok_ppl": 22.05,
+      "word_ppl": 40.55,
+      "bpb": 0.9961
+    },
+    "wt103": {
+      "tok_ppl": 22.05,
+      "word_ppl": 40.55,
+      "bpb": 0.9961
+    },
+    "lambada_acc": 47.1,
+    "arc_easy_acc": 46.0,
+    "hellaswag_acc": 42.0,
+    "piqa_acc": 69.4,
+    "inf_full": {
+      "duration_s": 2.627,
+      "total_tokens": 256,
+      "tok_per_s": 97.4,
+      "mean_watts": 230.7,
+      "peak_watts": 234.0,
+      "total_joules": 606.1,
+      "kj_per_1m_tok": 2367.76,
+      "usd_per_1m_tok": 5.67344,
+      "num_power_samples": 16,
+      "early_exit_rate": 0.0
+    }
+  },
+  {
+    "model": "SmolLM2-360M",
+    "params": 361821120,
+    "wt2": {
+      "tok_ppl": 15.13,
+      "word_ppl": 30.99,
+      "bpb": 0.9238
+    },
+    "wt103": {
+      "tok_ppl": 15.13,
+      "word_ppl": 30.99,
+      "bpb": 0.9238
+    },
+    "lambada_acc": 52.4,
+    "arc_easy_acc": 68.2,
+    "hellaswag_acc": 50.0,
+    "piqa_acc": 72.4,
+    "inf_full": {
+      "duration_s": 4.773,
+      "total_tokens": 256,
+      "tok_per_s": 53.6,
+      "mean_watts": 225.01,
+      "peak_watts": 227.0,
+      "total_joules": 1073.9,
+      "kj_per_1m_tok": 4194.93,
+      "usd_per_1m_tok": 10.30541,
+      "num_power_samples": 29,
+      "early_exit_rate": 0.0
+    }
+  }
+]

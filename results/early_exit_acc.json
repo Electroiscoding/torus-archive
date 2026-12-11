@@ -1,0 +1,7 @@
+{
+  "model": "Torus 0.2 (360M Base)",
+  "conf": 0.35,
+  "lambada_acc_full": 29.8,
+  "lambada_acc_early_exit": 26.3,
+  "early_exit_rate_pct": 20.9
+}

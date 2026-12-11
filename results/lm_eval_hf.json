@@ -1,0 +1,149 @@
+{
+  "GPT-2 Medium (355M)": {
+    "wikitext": {
+      "name": "wikitext",
+      "alias": "wikitext",
+      "sample_len": 62,
+      "word_perplexity,none": 27.070374225706626,
+      "word_perplexity_stderr,none": "N/A",
+      "byte_perplexity,none": 1.8530348501342446,
+      "byte_perplexity_stderr,none": "N/A",
+      "bits_per_byte,none": 0.8898900144699031,
+      "bits_per_byte_stderr,none": "N/A"
+    },
+    "lambada_openai": {
+      "name": "lambada_openai",
+      "alias": "lambada_openai",
+      "sample_len": 5153,
+      "perplexity,none": 17.789077823495965,
+      "perplexity_stderr,none": 0.5825689032970843,
+      "acc,none": 0.4145158160294974,
+      "acc_stderr,none": 0.006863414211397148
+    },
+    "arc_easy": {
+      "name": "arc_easy",
+      "alias": "arc_easy",
+      "sample_len": 2376,
+      "acc,none": 0.4957912457912458,
+      "acc_stderr,none": 0.010259420038764072,
+      "acc_norm,none": 0.4335016835016835,
+      "acc_norm_stderr,none": 0.010168640625454209
+    },
+    "hellaswag": {
+      "name": "hellaswag",
+      "alias": "hellaswag",
+      "sample_len": 10042,
+      "acc,none": 0.33300139414459273,
+      "acc_stderr,none": 0.004703238534045631,
+      "acc_norm,none": 0.3932483569010157,
+      "acc_norm_stderr,none": 0.004874728756528187
+    },
+    "piqa": {
+      "name": "piqa",
+      "alias": "piqa",
+      "sample_len": 1838,
+      "acc,none": 0.6713819368879217,
+      "acc_stderr,none": 0.010959127105167173,
+      "acc_norm,none": 0.661588683351469,
+      "acc_norm_stderr,none": 0.011039817512986966
+    }
+  },
+  "Pythia-410M": {
+    "wikitext": {
+      "name": "wikitext",
+      "alias": "wikitext",
+      "sample_len": 62,
+      "word_perplexity,none": 20.79016047262991,
+      "word_perplexity_stderr,none": "N/A",
+      "byte_perplexity,none": 1.7637864585328933,
+      "byte_perplexity_stderr,none": "N/A",
+      "bits_per_byte,none": 0.8186759045098407,
+      "bits_per_byte_stderr,none": "N/A"
+    },
+    "lambada_openai": {
+      "name": "lambada_openai",
+      "alias": "lambada_openai",
+      "sample_len": 5153,
+      "perplexity,none": 12.956101123863876,
+      "perplexity_stderr,none": 0.38967401732254847,
+      "acc,none": 0.4729283912284106,
+      "acc_stderr,none": 0.006955759823355695
+    },
+    "arc_easy": {
+      "name": "arc_easy",
+      "alias": "arc_easy",
+      "sample_len": 2376,
+      "acc,none": 0.5202020202020202,
+      "acc_stderr,none": 0.010251405621305271,
+      "acc_norm,none": 0.4562289562289562,
+      "acc_norm_stderr,none": 0.0102203943837221
+    },
+    "hellaswag": {
+      "name": "hellaswag",
+      "alias": "hellaswag",
+      "sample_len": 10042,
+      "acc,none": 0.3372834096793467,
+      "acc_stderr,none": 0.004718162860083104,
+      "acc_norm,none": 0.4004182433778132,
+      "acc_norm_stderr,none": 0.004889817489739654
+    },
+    "piqa": {
+      "name": "piqa",
+      "alias": "piqa",
+      "sample_len": 1838,
+      "acc,none": 0.6664853101196954,
+      "acc_stderr,none": 0.011000139592184717,
+      "acc_norm,none": 0.6681175190424374,
+      "acc_norm_stderr,none": 0.010986617776361507
+    }
+  },
+  "SmolLM2-360M": {
+    "wikitext": {
+      "name": "wikitext",
+      "alias": "wikitext",
+      "sample_len": 62,
+      "word_perplexity,none": 15.661878185372586,
+      "word_perplexity_stderr,none": "N/A",
+      "byte_perplexity,none": 1.6727913386063842,
+      "byte_perplexity_stderr,none": "N/A",
+      "bits_per_byte,none": 0.7422574970604748,
+      "bits_per_byte_stderr,none": "N/A"
+    },
+    "lambada_openai": {
+      "name": "lambada_openai",
+      "alias": "lambada_openai",
+      "sample_len": 5153,
+      "perplexity,none": 9.376915644550014,
+      "perplexity_stderr,none": 0.2647372774102,
+      "acc,none": 0.5332815835435668,
+      "acc_stderr,none": 0.006950528603228106
+    },
+    "arc_easy": {
+      "name": "arc_easy",
+      "alias": "arc_easy",
+      "sample_len": 2376,
+      "acc,none": 0.7062289562289562,
+      "acc_stderr,none": 0.009346423298166614,
+      "acc_norm,none": 0.6818181818181818,
+      "acc_norm_stderr,none": 0.009557408782506306
+    },
+    "hellaswag": {
+      "name": "hellaswag",
+      "alias": "hellaswag",
+      "sample_len": 10042,
+      "acc,none": 0.42949611631149176,
+      "acc_stderr,none": 0.004939925958729044,
+      "acc_norm,none": 0.5621390161322446,
+      "acc_norm_stderr,none": 0.004951097802776246
+    },
+    "piqa": {
+      "name": "piqa",
+      "alias": "piqa",
+      "sample_len": 1838,
+      "acc,none": 0.7165397170837867,
+      "acc_stderr,none": 0.010515057791151928,
+      "acc_norm,none": 0.7187159956474428,
+      "acc_norm_stderr,none": 0.010490509832327499
+    }
+  }
+}

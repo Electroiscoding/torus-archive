@@ -1,0 +1,47 @@
+{
+  "tag": "circ_ipc_4x2_w640",
+  "arch": "circular",
+  "params": 52521600,
+  "wall_s": 348.3,
+  "peak_vram_gb": 20.044,
+  "final_val_loss": 5.1078,
+  "final_val_ppl": 165.31,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9537,
+      "val_loss": 10.8368,
+      "val_ppl": 50856.87
+    },
+    {
+      "step": 100,
+      "train_loss": 6.9676,
+      "val_loss": 7.08,
+      "val_ppl": 1188.03
+    },
+    {
+      "step": 250,
+      "train_loss": 5.9884,
+      "val_loss": 6.1687,
+      "val_ppl": 477.58
+    },
+    {
+      "step": 500,
+      "train_loss": 5.4238,
+      "val_loss": 5.5073,
+      "val_ppl": 246.5
+    },
+    {
+      "step": 750,
+      "train_loss": 5.1666,
+      "val_loss": 5.2253,
+      "val_ppl": 185.92
+    },
+    {
+      "step": 1000,
+      "train_loss": 5.0078,
+      "val_loss": 5.1078,
+      "val_ppl": 165.31
+    }
+  ]
+}

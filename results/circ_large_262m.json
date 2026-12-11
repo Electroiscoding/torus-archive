@@ -1,0 +1,124 @@
+{
+  "model": "CircFlashIPCLM-Large (128.6M unique / 12 eff layers)",
+  "params": 128607232,
+  "train_stats": {
+    "duration_s": 1179.092,
+    "total_tokens": 262144000,
+    "tok_per_s": 222327.1,
+    "mean_watts": 741.82,
+    "peak_watts": 752.0,
+    "total_joules": 874673.1,
+    "kj_per_1m_tok": 3.34,
+    "usd_per_1m_tok": 0.00249,
+    "num_power_samples": 2033
+  },
+  "val_eval_overhead_s": 23.296,
+  "peak_vram_gb": 72.887,
+  "final_val_loss": 3.7467,
+  "final_val_ppl": 42.38,
+  "history": [
+    {
+      "step": 1,
+      "tokens_m": 0.07,
+      "train_loss": 11.0271,
+      "val_loss": 10.9844,
+      "val_ppl": 58946.83
+    },
+    {
+      "step": 250,
+      "tokens_m": 16.38,
+      "train_loss": 5.5402,
+      "val_loss": 5.5796,
+      "val_ppl": 264.98
+    },
+    {
+      "step": 500,
+      "tokens_m": 32.77,
+      "train_loss": 4.8057,
+      "val_loss": 4.8827,
+      "val_ppl": 131.99
+    },
+    {
+      "step": 1000,
+      "tokens_m": 65.54,
+      "train_loss": 4.2512,
+      "val_loss": 4.3354,
+      "val_ppl": 76.35
+    },
+    {
+      "step": 1500,
+      "tokens_m": 98.3,
+      "train_loss": 3.9296,
+      "val_loss": 4.1155,
+      "val_ppl": 61.28
+    },
+    {
+      "step": 2000,
+      "tokens_m": 131.07,
+      "train_loss": 3.8665,
+      "val_loss": 3.9801,
+      "val_ppl": 53.52
+    },
+    {
+      "step": 2500,
+      "tokens_m": 163.84,
+      "train_loss": 3.7796,
+      "val_loss": 3.882,
+      "val_ppl": 48.52
+    },
+    {
+      "step": 3000,
+      "tokens_m": 196.61,
+      "train_loss": 3.6747,
+      "val_loss": 3.8151,
+      "val_ppl": 45.38
+    },
+    {
+      "step": 3500,
+      "tokens_m": 229.38,
+      "train_loss": 3.6693,
+      "val_loss": 3.7705,
+      "val_ppl": 43.4
+    },
+    {
+      "step": 4000,
+      "tokens_m": 262.14,
+      "train_loss": 3.5803,
+      "val_loss": 3.7467,
+      "val_ppl": 42.38
+    }
+  ],
+  "inference_stats": {
+    "duration_s": 2.181,
+    "total_tokens": 480,
+    "tok_per_s": 220.1,
+    "mean_watts": 289.25,
+    "peak_watts": 303.0,
+    "total_joules": 630.8,
+    "kj_per_1m_tok": 1314.12,
+    "usd_per_1m_tok": 2.5114,
+    "num_power_samples": 14
+  },
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that the idea of coding that is the best, and therefore one that can be used to design software is that it is based on a set of criteria that are essential for development. The idea is in that programming is based on specific criteria that make sense to programmers from above that they are based on specific criteria and that there are no rules or guidelines for how coding should be applied.\nIn order that one can create the code in such a way as to define the type of task that"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that a large fraction of all the world\u2019s population was probably more than half the world population.\nThe first ever study of the planet could be taken by the scientific community as part of an effort to estimate how many of the universe's animals are. In 1972, a team of scientists from Washington University found that for every 10 million years, these animals were so far away that they were all more likely to have lived in their place.\nThe researchers also discovered the first known"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, it\u2019s important to use a simple algorithm that can be used in three different formats. The algorithm will help you get the full strength of one of these, and you won\u2019t have to worry about the accuracy as a result.\nThe algorithm is designed to run continuously with a high-value task on the same chip. It can take several hours to produce more memory, and it can be used in many applications. So if you want to build a neural network"
+    },
+    {
+      "prompt": "Explain why photosynthesis is essential for life on Earth:",
+      "output": "Explain why photosynthesis is essential for life on Earth:\n- Algae are an important nutrient source of algae, and their use can help improve the quality and productivity of the soil.\n- The chemical composition and chemistry behind algae are also important. Nitrogen carbonate (H2C), which is derived from a plant\u2019s leafy green algae is found in most plants, is essential for life on Earth\n- Phosphorus from fish is a key nutrient source for fish, including waterfowl, ducks, and"
+    },
+    {
+      "prompt": "The main difference between renewable and non-renewable energy is that",
+      "output": "The main difference between renewable and non-renewable energy is that it\u2019s the renewable, non-renewable, and natural gas.\nSo what happens when they don\u2019t actually add up renewable energy? It turns out the most likely scenario is for a renewable source of non-renewable electricity to grow in your own home. But as with all renewable energy sources, many renewable sources are also replaced by fossil fuels. They\u2019re the only ones that aren\u2019t.<|endoftext|>The First Amendment\nIn"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "model": "CausalTransformerLM (torch.compile)",
+  "params": 51454464,
+  "train_stats": {
+    "duration_s": 59.591,
+    "total_tokens": 32768000,
+    "tok_per_s": 549881.3,
+    "mean_watts": 725.95,
+    "peak_watts": 753.0,
+    "total_joules": 43260.0,
+    "kj_per_1m_tok": 1.32,
+    "usd_per_1m_tok": 0.00101,
+    "num_power_samples": 218
+  },
+  "val_eval_overhead_s": 5.477,
+  "peak_vram_gb": 24.474,
+  "final_val_loss": 4.9674,
+  "final_val_ppl": 143.66,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9038,
+      "val_loss": 10.8083,
+      "val_ppl": 49431.54
+    },
+    {
+      "step": 100,
+      "train_loss": 6.39,
+      "val_loss": 6.5411,
+      "val_ppl": 693.03
+    },
+    {
+      "step": 250,
+      "train_loss": 5.6382,
+      "val_loss": 5.8083,
+      "val_ppl": 333.05
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2122,
+      "val_loss": 5.3041,
+      "val_ppl": 201.16
+    },
+    {
+      "step": 750,
+      "train_loss": 4.9986,
+      "val_loss": 5.0678,
+      "val_ppl": 158.82
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.8547,
+      "val_loss": 4.9674,
+      "val_ppl": 143.66
+    }
+  ]
+}

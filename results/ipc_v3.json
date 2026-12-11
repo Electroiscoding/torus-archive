@@ -1,0 +1,83 @@
+{
+  "model": "CausalIPCLMv3 (ipc_v3)",
+  "params": 51454464,
+  "gamma_x": 1.0,
+  "train_stats": {
+    "duration_s": 79.612,
+    "total_tokens": 32768000,
+    "tok_per_s": 411595.0,
+    "mean_watts": 743.92,
+    "peak_watts": 754.0,
+    "total_joules": 59224.9,
+    "kj_per_1m_tok": 1.81,
+    "usd_per_1m_tok": 0.00134,
+    "num_power_samples": 285
+  },
+  "val_eval_overhead_s": 4.704,
+  "peak_vram_gb": 26.474,
+  "final_val_loss": 4.9794,
+  "final_val_ppl": 145.39,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9037,
+      "val_loss": 10.8163,
+      "val_ppl": 49825.55
+    },
+    {
+      "step": 100,
+      "train_loss": 6.4124,
+      "val_loss": 6.5717,
+      "val_ppl": 714.61
+    },
+    {
+      "step": 250,
+      "train_loss": 5.6401,
+      "val_loss": 5.8198,
+      "val_ppl": 336.89
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2276,
+      "val_loss": 5.3141,
+      "val_ppl": 203.18
+    },
+    {
+      "step": 750,
+      "train_loss": 5.0102,
+      "val_loss": 5.0788,
+      "val_ppl": 160.59
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.8634,
+      "val_loss": 4.9794,
+      "val_ppl": 145.39
+    }
+  ],
+  "inference_stats": {
+    "duration_s": 1.631,
+    "total_tokens": 192,
+    "tok_per_s": 117.7,
+    "mean_watts": 216.1,
+    "peak_watts": 243.0,
+    "total_joules": 352.4,
+    "kj_per_1m_tok": 1835.38,
+    "usd_per_1m_tok": 4.69484,
+    "num_power_samples": 11
+  },
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that these models of mathematics have been proven to be a more inclusive role in making it hard to find.\n\u201cWe all know that, as we see in what is most important, how we see the importance of a high-level technology,\u201d he said.\n\u201cIf we\u2019re not in"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that the presence of a new human immune system at the heart rate.\nThe more common form of brain cancer, the more likely it is.\nThe more common form of a tumor, the more common, more serious, and more common, the more common cause of the disease in the body.\nThe more likely,"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, a large part of the structure. A new protocol has been made to improve the brain and other types of brain activity, but it is often used to test the cell phone, especially with a low-level vision, weight loss and a lower-pressure response.\nIn some regions of the cell, the cell is able"
+    }
+  ]
+}

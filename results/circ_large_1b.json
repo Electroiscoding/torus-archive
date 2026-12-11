@@ -1,0 +1,127 @@
+{
+  "model": "CircFlashIPCLM-Large (1.05B total tokens)",
+  "params": 128607232,
+  "train_stats": {
+    "duration_s": 3491.619,
+    "total_tokens": 786432000,
+    "tok_per_s": 225234.2,
+    "mean_watts": 743.8,
+    "peak_watts": 752.0,
+    "total_joules": 2597060.0,
+    "kj_per_1m_tok": 3.3,
+    "usd_per_1m_tok": 0.00245,
+    "num_power_samples": 3233
+  },
+  "val_eval_overhead_s": 22.648,
+  "peak_vram_gb": 73.365,
+  "final_val_loss": 3.4085,
+  "final_val_ppl": 30.22,
+  "history": [
+    {
+      "step": 1000,
+      "cum_tokens_m": 327.68,
+      "train_loss": 3.7103,
+      "val_loss": 3.8038,
+      "val_ppl": 44.87
+    },
+    {
+      "step": 2000,
+      "cum_tokens_m": 393.21,
+      "train_loss": 3.7152,
+      "val_loss": 3.7333,
+      "val_ppl": 41.81
+    },
+    {
+      "step": 3000,
+      "cum_tokens_m": 458.75,
+      "train_loss": 3.6349,
+      "val_loss": 3.6743,
+      "val_ppl": 39.42
+    },
+    {
+      "step": 4000,
+      "cum_tokens_m": 524.28,
+      "train_loss": 3.5202,
+      "val_loss": 3.6232,
+      "val_ppl": 37.46
+    },
+    {
+      "step": 5000,
+      "cum_tokens_m": 589.82,
+      "train_loss": 3.4838,
+      "val_loss": 3.5809,
+      "val_ppl": 35.9
+    },
+    {
+      "step": 6000,
+      "cum_tokens_m": 655.36,
+      "train_loss": 3.5405,
+      "val_loss": 3.5413,
+      "val_ppl": 34.51
+    },
+    {
+      "step": 7000,
+      "cum_tokens_m": 720.89,
+      "train_loss": 3.386,
+      "val_loss": 3.5052,
+      "val_ppl": 33.29
+    },
+    {
+      "step": 8000,
+      "cum_tokens_m": 786.43,
+      "train_loss": 3.3514,
+      "val_loss": 3.4733,
+      "val_ppl": 32.24
+    },
+    {
+      "step": 9000,
+      "cum_tokens_m": 851.96,
+      "train_loss": 3.3712,
+      "val_loss": 3.4487,
+      "val_ppl": 31.46
+    },
+    {
+      "step": 10000,
+      "cum_tokens_m": 917.5,
+      "train_loss": 3.3734,
+      "val_loss": 3.4285,
+      "val_ppl": 30.83
+    },
+    {
+      "step": 11000,
+      "cum_tokens_m": 983.04,
+      "train_loss": 3.3337,
+      "val_loss": 3.4156,
+      "val_ppl": 30.43
+    },
+    {
+      "step": 12000,
+      "cum_tokens_m": 1048.57,
+      "train_loss": 3.3031,
+      "val_loss": 3.4085,
+      "val_ppl": 30.22
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that the likelihood of a given event is not always proportional to the predicted event. This is an important first step in determining whether or not a particular event is likely to occur. However, it should be noted that this is not necessarily the case for all events, which is also often used as a proxy for predicting future behavior.\nTo determine the likelihood of a given event occurring, we use a linear regression model (SEM) and an S-model to predict the probability of an"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that the protein in a human gut is responsible for making up the majority of our immune system's white blood cells.\nThe discovery was not just a revelation to science; it has also inspired scientists, including scientists from the University of California, Santa Barbara and the University of Colorado. In a paper published this week in Nature Communications, the scientists explain that the protein is responsible for making up the majority of our immune system's white blood cells.\nThe researchers used tiny X-rays to"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, we first need to understand how the brain works. For instance, it can be thought of as a set of circuits that work together to make a sense of \u201ca\u201d sound. The computer then performs the task and uses a variety of different types of processing to create its own sound.\nTo build this system, we first have to figure out how the brain works by taking the input from a computer and doing a series of actions based on that input. For example,"
+    },
+    {
+      "prompt": "Explain why photosynthesis is essential for life on Earth:",
+      "output": "Explain why photosynthesis is essential for life on Earth:\n- Photosynthesis uses sunlight to convert carbon dioxide into glucose.\n- The process of photosynthesis is called a cellular respiration (or the breakdown of carbon, oxygen and nitrogen).\nWhy did the dinosaurs eat meat?\nThe Jurassic Park, located in the middle of South America, was the world\u2019s first zoo that was later named after the dinosaurs. The park was established and opened to public because of its rich biodiversity found throughout Central and South America.\nWhat"
+    },
+    {
+      "prompt": "The main difference between renewable and non-renewable energy is that",
+      "output": "The main difference between renewable and non-renewable energy is that renewable energy tends to be the cheapest.\nHowever, some of these factors have a significant impact on how renewable energy will be used in the U.S. In the next few months, we\u2019ll look at what happens when renewable energies become more abundant as a result of the supply of coal and other forms of renewable energy. A better understanding of why renewable energy is such an important topic is necessary to answer some of these questions before we get into the future.\nA"
+    }
+  ]
+}

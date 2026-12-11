@@ -1,0 +1,47 @@
+{
+  "tag": "hybrid_win_ipc",
+  "arch": "hybrid_win",
+  "params": 51454464,
+  "wall_s": 318.62,
+  "peak_vram_gb": 26.228,
+  "final_val_loss": 4.9734,
+  "final_val_ppl": 144.51,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.903,
+      "val_loss": 10.7934,
+      "val_ppl": 48696.28
+    },
+    {
+      "step": 100,
+      "train_loss": 6.5211,
+      "val_loss": 6.6581,
+      "val_ppl": 779.06
+    },
+    {
+      "step": 250,
+      "train_loss": 5.6763,
+      "val_loss": 5.8538,
+      "val_ppl": 348.55
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2291,
+      "val_loss": 5.3212,
+      "val_ppl": 204.62
+    },
+    {
+      "step": 750,
+      "train_loss": 5.0053,
+      "val_loss": 5.0754,
+      "val_ppl": 160.04
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.8566,
+      "val_loss": 4.9734,
+      "val_ppl": 144.51
+    }
+  ]
+}

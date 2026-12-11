@@ -1,0 +1,47 @@
+{
+  "tag": "alt_sparse_ipc",
+  "arch": "alt_sparse",
+  "params": 51454464,
+  "wall_s": 248.06,
+  "peak_vram_gb": 23.953,
+  "final_val_loss": 7.1759,
+  "final_val_ppl": 1307.58,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9037,
+      "val_loss": 10.8691,
+      "val_ppl": 52527.05
+    },
+    {
+      "step": 100,
+      "train_loss": 7.555,
+      "val_loss": 7.6341,
+      "val_ppl": 2067.48
+    },
+    {
+      "step": 250,
+      "train_loss": 7.2234,
+      "val_loss": 7.3546,
+      "val_ppl": 1563.34
+    },
+    {
+      "step": 500,
+      "train_loss": 7.3068,
+      "val_loss": 7.3419,
+      "val_ppl": 1543.64
+    },
+    {
+      "step": 750,
+      "train_loss": 7.2261,
+      "val_loss": 7.2076,
+      "val_ppl": 1349.7
+    },
+    {
+      "step": 1000,
+      "train_loss": 7.1382,
+      "val_loss": 7.1759,
+      "val_ppl": 1307.58
+    }
+  ]
+}

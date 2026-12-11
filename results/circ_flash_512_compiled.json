@@ -1,0 +1,57 @@
+{
+  "model": "CircFlashIPCLM-512 (3x2, torch.compile)",
+  "params": 35396096,
+  "train_stats": {
+    "duration_s": 52.137,
+    "total_tokens": 32768000,
+    "tok_per_s": 628496.0,
+    "mean_watts": 736.47,
+    "peak_watts": 752.0,
+    "total_joules": 38397.5,
+    "kj_per_1m_tok": 1.17,
+    "usd_per_1m_tok": 0.00088,
+    "num_power_samples": 191
+  },
+  "val_eval_overhead_s": 3.408,
+  "peak_vram_gb": 23.388,
+  "final_val_loss": 4.9991,
+  "final_val_ppl": 148.29,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.912,
+      "val_loss": 10.8254,
+      "val_ppl": 50280.74
+    },
+    {
+      "step": 100,
+      "train_loss": 6.7248,
+      "val_loss": 6.8519,
+      "val_ppl": 945.71
+    },
+    {
+      "step": 250,
+      "train_loss": 5.7839,
+      "val_loss": 5.9658,
+      "val_ppl": 389.87
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2868,
+      "val_loss": 5.3732,
+      "val_ppl": 215.54
+    },
+    {
+      "step": 750,
+      "train_loss": 5.0446,
+      "val_loss": 5.1144,
+      "val_ppl": 166.41
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.902,
+      "val_loss": 4.9991,
+      "val_ppl": 148.29
+    }
+  ]
+}

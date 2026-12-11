@@ -1,0 +1,82 @@
+{
+  "model": "HybridWindowIPCLM (hybrid_win_ipc_solo)",
+  "params": 51454464,
+  "train_stats": {
+    "duration_s": 84.668,
+    "total_tokens": 32768000,
+    "tok_per_s": 387018.3,
+    "mean_watts": 742.65,
+    "peak_watts": 756.0,
+    "total_joules": 62878.4,
+    "kj_per_1m_tok": 1.92,
+    "usd_per_1m_tok": 0.00143,
+    "num_power_samples": 304
+  },
+  "val_eval_overhead_s": 5.173,
+  "peak_vram_gb": 26.227,
+  "final_val_loss": 4.9734,
+  "final_val_ppl": 144.51,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.903,
+      "val_loss": 10.7934,
+      "val_ppl": 48696.28
+    },
+    {
+      "step": 100,
+      "train_loss": 6.5211,
+      "val_loss": 6.6581,
+      "val_ppl": 779.06
+    },
+    {
+      "step": 250,
+      "train_loss": 5.6763,
+      "val_loss": 5.8538,
+      "val_ppl": 348.55
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2291,
+      "val_loss": 5.3212,
+      "val_ppl": 204.62
+    },
+    {
+      "step": 750,
+      "train_loss": 5.0053,
+      "val_loss": 5.0754,
+      "val_ppl": 160.04
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.8566,
+      "val_loss": 4.9734,
+      "val_ppl": 144.51
+    }
+  ],
+  "inference_stats": {
+    "duration_s": 1.65,
+    "total_tokens": 192,
+    "tok_per_s": 116.4,
+    "mean_watts": 214.54,
+    "peak_watts": 244.0,
+    "total_joules": 354.0,
+    "kj_per_1m_tok": 1843.78,
+    "usd_per_1m_tok": 4.75073,
+    "num_power_samples": 11
+  },
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that these models take place in the process, and that the authors show, the researchers are not able to determine the potential for the results of the study.\nThe study is a critical question that would be needed to achieve a high level of error and be effective, and that the results may be a significant role. They are"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that a \"sub-tilled particle\" at the University of Illinois, in July 1993. As a result, researchers concluded that the researchers showed that light-borne stress can have a low-dose, high-rich-type system.\nThis year, however, was a new scientist at Boston University, which included the"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, a small amount of brain structure can be used to measure the effect of brain function, and to maintain a different understanding of the brain's function. The result of this approach is that we have a long time to communicate with the human brain.\nAs a result, the brain cells of our brain are able to function in"
+    }
+  ]
+}

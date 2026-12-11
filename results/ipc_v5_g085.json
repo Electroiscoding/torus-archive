@@ -1,0 +1,83 @@
+{
+  "model": "CausalIPCLMv5 (ipc_v5_g085)",
+  "params": 51454464,
+  "gamma_x": 0.85,
+  "train_stats": {
+    "duration_s": 79.357,
+    "total_tokens": 32768000,
+    "tok_per_s": 412916.7,
+    "mean_watts": 746.42,
+    "peak_watts": 754.0,
+    "total_joules": 59234.0,
+    "kj_per_1m_tok": 1.81,
+    "usd_per_1m_tok": 0.00134,
+    "num_power_samples": 291
+  },
+  "val_eval_overhead_s": 4.706,
+  "peak_vram_gb": 26.474,
+  "final_val_loss": 5.0062,
+  "final_val_ppl": 149.34,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9037,
+      "val_loss": 10.8164,
+      "val_ppl": 49833.52
+    },
+    {
+      "step": 100,
+      "train_loss": 6.6162,
+      "val_loss": 6.7463,
+      "val_ppl": 850.91
+    },
+    {
+      "step": 250,
+      "train_loss": 5.7401,
+      "val_loss": 5.9185,
+      "val_ppl": 371.84
+    },
+    {
+      "step": 500,
+      "train_loss": 5.2724,
+      "val_loss": 5.364,
+      "val_ppl": 213.58
+    },
+    {
+      "step": 750,
+      "train_loss": 5.0418,
+      "val_loss": 5.1135,
+      "val_ppl": 166.25
+    },
+    {
+      "step": 1000,
+      "train_loss": 4.8943,
+      "val_loss": 5.0062,
+      "val_ppl": 149.34
+    }
+  ],
+  "inference_stats": {
+    "duration_s": 1.553,
+    "total_tokens": 192,
+    "tok_per_s": 123.6,
+    "mean_watts": 215.73,
+    "peak_watts": 244.0,
+    "total_joules": 335.0,
+    "kj_per_1m_tok": 1744.88,
+    "usd_per_1m_tok": 4.47099,
+    "num_power_samples": 11
+  },
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that these models take that advantage as a model for a variety of specific types of technology and data, and that the data on the field will always be different for the data, and in turn how the analysis of data is generated and what is happening here.\nAccording to the report, two of the findings of the data collected"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that a human cancer can make the immune system a cause of cancer.\nThe American Cancer Institute (USCCN) said that people who are developing cancer may be able to take a diagnosis and find a medication to provide a treatment that is usually given to the virus in the course of the course.\n\"The vaccine is"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, a small amount of electrical energy. A better understanding of the different types of electricity, and the potential for the use of electric fuels is to keep the energy required for the power system.\nIn a new approach, a good energy-resistant system is used to operate the energy industry in some cities. It can be used"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sft_steps": 600,
+  "sft_tokens": 8715517,
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that if you have a sequence of events, such as an event in a given dataset, and you want to predict the next event based on those events, you can use a machine learning algorithm to train a model. It's like building a model from scratch, instead of having to build one from scratch.\n\nOne popular example of predictive coding is the popular GPT-3 language model, which is designed to simulate human language and has become widely used in natural language processing tasks such as chatbots and virtual assistants. Another example is the BERT (Bidirectional Analysis of Interaction Patterns) algorithm, developed by Google, that can"
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that a small amount of radiation from the Sun led to a dramatic increase in the number of stars within our Milky Way galaxy.\n\nThe discovery of this cosmic event was made by astronomer Edwin Hubble, who noticed that the number of stars within our galaxy increased dramatically after the Sun's light had been absorbed by the gas and dust that surrounded it. This finding was later confirmed by another astronomer, Edwin Hubble, who observed that the number of stars within our Milky Way galaxy also increased in a predictable sequence.\n\nThe discovery of cosmic radiation led to the development of new theories about the origin of our universe. The theory proposed that the vast majority of"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network, the first step is to select the right architecture for your specific application.\n\n2. **Select the architecture:** The next step in building a neural network involves selecting an appropriate architecture for your particular problem and application. There are several architectures available, including backpropagation and gradient descent, among others. Each has its advantages and disadvantages, so it's important to choose the one that best meets your needs.\n\n3. **Choose the model:** Once you have selected the architecture, you need to choose the type of neural network that will be used for your problem. There are several different types of neural networks, each with"
+    },
+    {
+      "prompt": "Explain why photosynthesis is essential for life on Earth:",
+      "output": "Explain why photosynthesis is essential for life on Earth:\n\nPhotosynthesis, also known as the \"greenhouse effect,\" is an important process that occurs in all living organisms. It allows plants and other organisms to convert sunlight, water, and carbon dioxide into glucose (sugar) and oxygen. This process helps to regulate the climate by storing carbon dioxide from the atmosphere in the form of plant tissues.\n\nIn addition to helping to keep our planet habitable for life, photosynthesis is also important for regulating the Earth's temperature. The sun's energy heats up water on land and ice in polar oceans, causing a greenhouse effect that helps to maintain a balance between the heat coming from the sun"
+    },
+    {
+      "prompt": "The main difference between renewable and non-renewable energy is that",
+      "output": "The main difference between renewable and non-renewable energy is that renewable sources of energy are replenished naturally, while non-renewable sources require human intervention to sustain their availability.\n\n1. Renewable Energy: This refers to the production of electricity from natural resources such as wind, solar, hydroelectric, geothermal, and biofuels that can be replenished at a rate that is constant over time. Renewable energy sources are abundant and clean, unlike fossil fuels which release harmful pollutants when burned.\n\n2. Energy Efficiency: This refers to the use of energy-efficient technologies and practices in buildings, transportation, and other industries, to reduce energy consumption and emissions, thereby reducing"
+    }
+  ]
+}

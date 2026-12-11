@@ -1,0 +1,84 @@
+{
+  "model": "CausalIPCLM (ipc_v1)",
+  "params": 51454464,
+  "gamma_x": 1.0,
+  "n_settle": 1,
+  "train_stats": {
+    "duration_s": 90.19,
+    "total_tokens": 32768000,
+    "tok_per_s": 363320.5,
+    "mean_watts": 745.15,
+    "peak_watts": 756.0,
+    "total_joules": 67205.4,
+    "kj_per_1m_tok": 2.05,
+    "usd_per_1m_tok": 0.00152,
+    "num_power_samples": 320
+  },
+  "val_eval_overhead_s": 4.644,
+  "peak_vram_gb": 19.917,
+  "final_val_loss": 7.6573,
+  "final_val_ppl": 2116.01,
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 10.9037,
+      "val_loss": 10.8922,
+      "val_ppl": 53756.87
+    },
+    {
+      "step": 100,
+      "train_loss": 7.6519,
+      "val_loss": 7.7328,
+      "val_ppl": 2281.96
+    },
+    {
+      "step": 250,
+      "train_loss": 7.5973,
+      "val_loss": 7.7265,
+      "val_ppl": 2267.67
+    },
+    {
+      "step": 500,
+      "train_loss": 7.6319,
+      "val_loss": 7.6863,
+      "val_ppl": 2178.19
+    },
+    {
+      "step": 750,
+      "train_loss": 7.69,
+      "val_loss": 7.6949,
+      "val_ppl": 2197.12
+    },
+    {
+      "step": 1000,
+      "train_loss": 7.6299,
+      "val_loss": 7.6573,
+      "val_ppl": 2116.01
+    }
+  ],
+  "inference_stats": {
+    "duration_s": 1.606,
+    "total_tokens": 192,
+    "tok_per_s": 119.6,
+    "mean_watts": 216.27,
+    "peak_watts": 242.0,
+    "total_joules": 347.3,
+    "kj_per_1m_tok": 1808.68,
+    "usd_per_1m_tok": 4.6229,
+    "num_power_samples": 11
+  },
+  "samples": [
+    {
+      "prompt": "The theory of predictive coding suggests that",
+      "output": "The theory of predictive coding suggests that for the of that- as the, are as the in, the it are\n, on\n the to on the be the, the and for in of, ( in\n on in. the of the from- and of the\n be is and to\ufffd was the and the and. of..."
+    },
+    {
+      "prompt": "In 1969, scientists discovered that",
+      "output": "In 1969, scientists discovered that as a., of and, or at, the:. be in for the the from. that and the be.\ufffd a. of\n the or, the a.. and,.,,.- a\n:,, this from the the the and in the the. and to,.,"
+    },
+    {
+      "prompt": "To build a high-efficiency neural network,",
+      "output": "To build a high-efficiency neural network,, of,,, the. of of. a on is.,\ufffd\n you. to, the was, to was the, can to and the,\n, and and on, a\n you, is\n and a). the of and to the of with\n and. they the for is in"
+    }
+  ]
+}

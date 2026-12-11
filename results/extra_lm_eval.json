@@ -1,0 +1,250 @@
+{
+  "lm_eval": {
+    "GPT-2 Small (124M)": {
+      "wikitext": {
+        "name": "wikitext",
+        "alias": "wikitext",
+        "sample_len": 62,
+        "word_perplexity,none": 37.794233794874295,
+        "word_perplexity_stderr,none": "N/A",
+        "byte_perplexity,none": 1.9723612523712137,
+        "byte_perplexity_stderr,none": "N/A",
+        "bits_per_byte,none": 0.9799238160529733,
+        "bits_per_byte_stderr,none": "N/A"
+      },
+      "lambada_openai": {
+        "name": "lambada_openai",
+        "alias": "lambada_openai",
+        "sample_len": 5153,
+        "perplexity,none": 38.581570139665146,
+        "perplexity_stderr,none": 1.4193176998745662,
+        "acc,none": 0.3079759363477586,
+        "acc_stderr,none": 0.0064317782565052745
+      },
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 2376,
+        "acc,none": 0.44023569023569026,
+        "acc_stderr,none": 0.010186228624515719,
+        "acc_norm,none": 0.398989898989899,
+        "acc_norm_stderr,none": 0.010048240683798788
+      },
+      "hellaswag": {
+        "name": "hellaswag",
+        "alias": "hellaswag",
+        "sample_len": 10042,
+        "acc,none": 0.28958374825731925,
+        "acc_stderr,none": 0.004526422125860998,
+        "acc_norm,none": 0.31228838876717785,
+        "acc_norm_stderr,none": 0.004624796348128743
+      },
+      "piqa": {
+        "name": "piqa",
+        "alias": "piqa",
+        "sample_len": 1838,
+        "acc,none": 0.6235038084874864,
+        "acc_stderr,none": 0.011304341550126641,
+        "acc_norm,none": 0.6273122959738846,
+        "acc_norm_stderr,none": 0.011281318332897767
+      }
+    },
+    "Pythia-160M (300B)": {
+      "wikitext": {
+        "name": "wikitext",
+        "alias": "wikitext",
+        "sample_len": 62,
+        "word_perplexity,none": 59.74604337191826,
+        "word_perplexity_stderr,none": "N/A",
+        "byte_perplexity,none": 2.1487143800427,
+        "byte_perplexity_stderr,none": "N/A",
+        "bits_per_byte,none": 1.103473723863106,
+        "bits_per_byte_stderr,none": "N/A"
+      },
+      "lambada_openai": {
+        "name": "lambada_openai",
+        "alias": "lambada_openai",
+        "sample_len": 5153,
+        "perplexity,none": 106.02751514334602,
+        "perplexity_stderr,none": 4.425962896950984,
+        "acc,none": 0.12342324859305259,
+        "acc_stderr,none": 0.004582532286243313
+      },
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 2376,
+        "acc,none": 0.3771043771043771,
+        "acc_stderr,none": 0.009945041946366447,
+        "acc_norm,none": 0.3728956228956229,
+        "acc_norm_stderr,none": 0.009922743197129104
+      },
+      "hellaswag": {
+        "name": "hellaswag",
+        "alias": "hellaswag",
+        "sample_len": 10042,
+        "acc,none": 0.27992431786496713,
+        "acc_stderr,none": 0.004480442446762721,
+        "acc_norm,none": 0.3080063732324238,
+        "acc_norm_stderr,none": 0.004607256752931704
+      },
+      "piqa": {
+        "name": "piqa",
+        "alias": "piqa",
+        "sample_len": 1838,
+        "acc,none": 0.5946681175190425,
+        "acc_stderr,none": 0.011454816387346781,
+        "acc_norm,none": 0.5778019586507073,
+        "acc_norm_stderr,none": 0.01152372892677764
+      }
+    },
+    "Pythia-410M (step4000 ~8.4B tok)": {
+      "wikitext": {
+        "name": "wikitext",
+        "alias": "wikitext",
+        "sample_len": 62,
+        "word_perplexity,none": 39.923441612772415,
+        "word_perplexity_stderr,none": "N/A",
+        "byte_perplexity,none": 1.992680335334463,
+        "byte_perplexity_stderr,none": "N/A",
+        "bits_per_byte,none": 0.9947102924063997,
+        "bits_per_byte_stderr,none": "N/A"
+      },
+      "lambada_openai": {
+        "name": "lambada_openai",
+        "alias": "lambada_openai",
+        "sample_len": 5153,
+        "perplexity,none": 59.034473215968205,
+        "perplexity_stderr,none": 2.3502807923891478,
+        "acc,none": 0.2854647777993402,
+        "acc_stderr,none": 0.00629216581376972
+      },
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 2376,
+        "acc,none": 0.4292929292929293,
+        "acc_stderr,none": 0.01015667807591118,
+        "acc_norm,none": 0.38762626262626265,
+        "acc_norm_stderr,none": 0.009997307914447627
+      },
+      "hellaswag": {
+        "name": "hellaswag",
+        "alias": "hellaswag",
+        "sample_len": 10042,
+        "acc,none": 0.2755427205735909,
+        "acc_stderr,none": 0.00445874235623817,
+        "acc_norm,none": 0.29187412865962953,
+        "acc_norm_stderr,none": 0.004536955796510832
+      },
+      "piqa": {
+        "name": "piqa",
+        "alias": "piqa",
+        "sample_len": 1838,
+        "acc,none": 0.6142546245919478,
+        "acc_stderr,none": 0.011357166777524,
+        "acc_norm,none": 0.6077257889009793,
+        "acc_norm_stderr,none": 0.011391846744072072
+      }
+    },
+    "OPT-350M (180B)": {
+      "wikitext": {
+        "name": "wikitext",
+        "alias": "wikitext",
+        "sample_len": 62,
+        "word_perplexity,none": 25.483367398879754,
+        "word_perplexity_stderr,none": "N/A",
+        "byte_perplexity,none": 1.8322176144505968,
+        "byte_perplexity_stderr,none": "N/A",
+        "bits_per_byte,none": 0.8735908640482839,
+        "bits_per_byte_stderr,none": "N/A"
+      },
+      "lambada_openai": {
+        "name": "lambada_openai",
+        "alias": "lambada_openai",
+        "sample_len": 5153,
+        "perplexity,none": 14.644783049948542,
+        "perplexity_stderr,none": 0.48808447388998727,
+        "acc,none": 0.4674946633029303,
+        "acc_stderr,none": 0.006951241609655189
+      },
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 2376,
+        "acc,none": 0.4515993265993266,
+        "acc_stderr,none": 0.010211600726405265,
+        "acc_norm,none": 0.4027777777777778,
+        "acc_norm_stderr,none": 0.010063960494989253
+      },
+      "hellaswag": {
+        "name": "hellaswag",
+        "alias": "hellaswag",
+        "sample_len": 10042,
+        "acc,none": 0.3217486556462856,
+        "acc_stderr,none": 0.004661924314755835,
+        "acc_norm,none": 0.36825333598884685,
+        "acc_norm_stderr,none": 0.0048134486154048995
+      },
+      "piqa": {
+        "name": "piqa",
+        "alias": "piqa",
+        "sample_len": 1838,
+        "acc,none": 0.6490750816104461,
+        "acc_stderr,none": 0.011135250564776647,
+        "acc_norm,none": 0.6403699673558215,
+        "acc_norm_stderr,none": 0.011196669936752529
+      }
+    }
+  },
+  "inf": {
+    "GPT-2 Small (124M)": {
+      "duration_s": 1.539,
+      "total_tokens": 256,
+      "tok_per_s": 166.4,
+      "mean_watts": 218.73,
+      "peak_watts": 226.0,
+      "total_joules": 336.6,
+      "kj_per_1m_tok": 1314.84,
+      "usd_per_1m_tok": 3.32281,
+      "num_power_samples": 11,
+      "params": 124439808
+    },
+    "Pythia-160M (300B)": {
+      "duration_s": 1.355,
+      "total_tokens": 256,
+      "tok_per_s": 189.0,
+      "mean_watts": 220.66,
+      "peak_watts": 224.0,
+      "total_joules": 298.9,
+      "kj_per_1m_tok": 1167.57,
+      "usd_per_1m_tok": 2.92486,
+      "num_power_samples": 10,
+      "params": 162322944
+    },
+    "Pythia-410M (step4000 ~8.4B tok)": {
+      "duration_s": 2.387,
+      "total_tokens": 256,
+      "tok_per_s": 107.2,
+      "mean_watts": 231.35,
+      "peak_watts": 234.0,
+      "total_joules": 552.3,
+      "kj_per_1m_tok": 2157.59,
+      "usd_per_1m_tok": 5.15517,
+      "num_power_samples": 16,
+      "params": 405334016
+    },
+    "OPT-350M (180B)": {
+      "duration_s": 2.093,
+      "total_tokens": 256,
+      "tok_per_s": 122.3,
+      "mean_watts": 233.28,
+      "peak_watts": 237.0,
+      "total_joules": 488.2,
+      "kj_per_1m_tok": 1907.21,
+      "usd_per_1m_tok": 4.51931,
+      "num_power_samples": 14,
+      "params": 331196416
+    }
+  }
+}

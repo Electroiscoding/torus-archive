@@ -18,7 +18,7 @@ datasets:
 - yahma/alpaca-cleaned
 ---
 
-![Torus Banner](./charts/torus_banner.jpg)
+![Torus 0.2 Banner](./charts/torus_banner.jpg)
 
 # Torus 0.2
 
@@ -32,20 +32,25 @@ All benchmarks below were executed on the exact same MI300X (`bfloat16`). Raw JS
 
 ## 1. Primary Capability Benchmark (`EleutherAI lm-evaluation-harness`)
 
-Evaluated on the full official test/validation splits using **EleutherAI `lm-eval==0.4.13`** (`wikitext` rolling log-likelihood, `lambada_openai` 5,153 samples, `arc_easy` 2,376 samples, `hellaswag` 10,042 samples, `piqa` 1,838 samples):
+Evaluated on the full official test/validation splits using **EleutherAI `lm-eval==0.4.13`** (`wikitext` rolling log-likelihood, `lambada_openai` 5,153 samples, `arc_easy` 2,376 samples, `hellaswag` 10,042 samples, `piqa` 1,838 samples). Includes **size-matched (`124M–405M`)** and **token-matched (`Pythia-410M @ step4000`, `~8.4B` tokens)** comparisons:
 
 ![lm-eval Benchmarks](./charts/chart_lm_eval.png)
 
 | Model | Params | Train Tokens | WikiText Word PPL ↓ | WikiText BPB ↓ | LAMBADA Acc ↑ | ARC-Easy (`acc_norm`) ↑ | HellaSwag (`acc_norm`) ↑ | PIQA (`acc_norm`) ↑ |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `Torus 0.1` (Base) | 128.6M | 1.05B | 71.52 | 1.1520 | 17.87% | 43.06% | 28.68% | 59.58% |
-| **`Torus 0.2` (Base)** | **360.4M** | **7.21B** | 35.18 | 0.9606 | 30.45% | **52.74%** | 39.37% | **66.76%** |
+| `GPT-2 Small` | 124.4M | ~40B | 37.79 | 0.9799 | 30.80% | 39.90% | 31.23% | 62.73% |
+| `Pythia-160M` | 162.3M | 300B | 59.75 | 1.1035 | 12.34% | 37.29% | 30.80% | 57.78% |
+| **`Torus 0.2` (Base)** | **360.4M** | **7.21B** | 35.18 | 0.9606 | 30.45% | **52.74%** | 39.37% | 66.76% |
 | **`Torus 0.2` (SFT)** | **360.4M** | **7.21B + SFT** | 37.17 | 0.9755 | 29.63% | 51.56% | **39.63%** | 66.21% |
-| `GPT-2 Medium` | 354.8M | ~40B (WebText) | 27.07 | 0.8899 | 41.45% | 43.35% | 39.32% | 66.16% |
-| `Pythia-410M` | 405.3M | 300B (Pile) | **20.79** | **0.8187** | **47.29%** | 45.62% | **40.04%** | **66.81%** |
+| `Pythia-410M @ step4000` *(token-matched)* | 405.3M | ~8.4B | 39.92 | 0.9947 | 28.55% | 38.76% | 29.19% | 60.77% |
+| `GPT-2 Medium` | 354.8M | ~40B | 27.07 | 0.8899 | 41.45% | 43.35% | 39.32% | 66.16% |
+| `OPT-350M` | 331.2M | 180B | 25.48 | 0.8736 | 46.75% | 40.28% | 36.83% | 64.04% |
+| `Pythia-410M` (Final) | 405.3M | 300B | **20.79** | **0.8187** | **47.29%** | 45.62% | **40.04%** | **66.81%** |
 
-- **Where `Torus 0.2` wins:** Outperforms both `GPT-2 Medium` (`43.35%`) and `Pythia-410M` (`45.62%`) on **`ARC-Easy` (`52.74%`)**, beats `GPT-2 Medium` on **`HellaSwag` (`39.63%` SFT / `39.37%` Base vs `39.32%`)** and **`PIQA` (`66.76%` vs `66.16%`)**, and nearly ties `Pythia-410M` (`66.81%`) on PIQA—despite `40×` fewer training tokens than Pythia.
-- **Where baselines win:** `GPT-2 Medium` and `Pythia-410M` (`300B` Pile tokens) lead on rolling Wikipedia perplexity (`wikitext`) and `LAMBADA` because `Torus 0.2` trained exclusively on `7.21B` FineWeb-Edu tokens (educational/STEM web pages, without Wikipedia or fiction books).
+- **Token-matched win (`7.21B` vs `~8.4B`):** At comparable tokens, `Torus 0.2` beats `Pythia-410M @ step4000` across **every benchmark**: `WikiText` (`35.18` vs `39.92`), `LAMBADA` (`30.45%` vs `28.55%`), `ARC-Easy` (`52.74%` vs `38.76%`, `+13.98%`), `HellaSwag` (`39.37%` vs `29.19%`, `+10.18%`), and `PIQA` (`66.76%` vs `60.77%`, `+5.99%`).
+- **vs. Full-Trained Legacy Models (`40B–300B` tokens):** `Torus 0.2` still beats `GPT-2 Medium`, `OPT-350M`, and `Pythia-410M` on **`ARC-Easy` (`52.74%`)**, beats `GPT-2 Medium` and `OPT-350M` on **`HellaSwag`** and **`PIQA`**, while `GPT-2 Medium`, `OPT-350M`, and `Pythia-410M` (`300B`) lead on Wikipedia perplexity and LAMBADA because `Torus 0.2` trained solely on FineWeb-Edu without Wikipedia or fiction books.
+- **`Torus 0.1` (`128.6M`, `1.05B` tokens):** Beats `Pythia-160M` (`300B` tokens) on `LAMBADA`, `ARC-Easy`, and `PIQA`, and beats `GPT-2 Small` (`124M`) on `ARC-Easy` (`43.06%` vs `39.90%`).
 
 ---
 
@@ -59,11 +64,15 @@ Measured solo on MI300X (`bfloat16`) generating `256` tokens (`4` prompts × `64
 | :--- | ---: | ---: | ---: | ---: | ---: |
 | `Torus 0.1` (Full 12L) | 139.7 tok/s | 248.1 W | 1,775.8 kJ | $3.96 | 0.0% |
 | `Torus 0.1` (Early-Exit, `conf ≥ 0.35`) | **182.1 tok/s** | 251.4 W | **1,380.4 kJ** | $3.04 | 51.6% |
+| `GPT-2 Small` (12L) | 166.4 tok/s | 218.7 W | 1,314.8 kJ | $3.32 | 0.0% |
+| `Pythia-160M` (12L) | **189.0 tok/s** | 220.7 W | **1,167.6 kJ** | $2.92 | 0.0% |
 | `Torus 0.2` Base (Full 20L) | 96.8 tok/s | 285.6 W | 2,952.0 kJ | $5.71 | 0.0% |
 | **`Torus 0.2` Base (Early-Exit, `conf ≥ 0.35`)** | **113.2 tok/s** | 288.8 W | **2,551.6 kJ** | $4.88 | 37.9% |
 | `Torus 0.2` SFT (Early-Exit, `conf ≥ 0.35`) | 109.2 tok/s | 282.5 W | 2,587.5 kJ | $5.06 | 45.3% |
+| `Pythia-410M @ step4000` (24L) | 107.2 tok/s | 231.3 W | 2,157.6 kJ | $5.16 | 0.0% |
 | `GPT-2 Medium` (24L) | 100.3 tok/s | 231.7 W | 2,310.4 kJ | $5.51 | 0.0% |
-| `Pythia-410M` (24L) | 97.4 tok/s | 230.7 W | 2,367.8 kJ | $5.67 | 0.0% |
+| `OPT-350M` (24L) | **122.3 tok/s** | 233.3 W | **1,907.2 kJ** | $4.52 | 0.0% |
+| `Pythia-410M` Final (24L) | 97.4 tok/s | 230.7 W | 2,367.8 kJ | $5.67 | 0.0% |
 
 - **Early-Exit Accuracy Check (`LAMBADA`, 1,000 samples on `Torus 0.2 Base`):** Full 20-layer depth = **`29.8%`** vs. `early_exit_conf = 0.35` = **`26.3%`** (`20.9%` early-exit rate)—a transparent `-3.5%` accuracy trade-off for faster generation.
 - **Note on Cost:** Dollar figures reflect unbatched `batch_size = 1` Python generation at `$1.990/hr`; batched serving reduces $/1M tokens proportionally.

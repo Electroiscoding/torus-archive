@@ -1,0 +1,146 @@
+{
+  "lm_eval": {
+    "Torus 0.3 (500M Base)": {
+      "wikitext": {
+        "name": "wikitext",
+        "alias": "wikitext",
+        "sample_len": 62,
+        "word_perplexity,none": 46.29788925635924,
+        "word_perplexity_stderr,none": "N/A",
+        "byte_perplexity,none": 2.048652361039329,
+        "byte_perplexity_stderr,none": "N/A",
+        "bits_per_byte,none": 1.0346751919843644,
+        "bits_per_byte_stderr,none": "N/A"
+      },
+      "lambada_openai": {
+        "name": "lambada_openai",
+        "alias": "lambada_openai",
+        "sample_len": 5153,
+        "perplexity,none": 81.12740641615507,
+        "perplexity_stderr,none": 3.9682455412722955,
+        "acc,none": 0.3130215408499903,
+        "acc_stderr,none": 0.006460568641291938
+      },
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 2376,
+        "acc,none": 0.4225589225589226,
+        "acc_stderr,none": 0.010135978222980905,
+        "acc_norm,none": 0.3813131313131313,
+        "acc_norm_stderr,none": 0.00996654249717114
+      },
+      "hellaswag": {
+        "name": "hellaswag",
+        "alias": "hellaswag",
+        "sample_len": 10042,
+        "acc,none": 0.2755427205735909,
+        "acc_stderr,none": 0.00445874235623817,
+        "acc_norm,none": 0.29107747460665206,
+        "acc_norm_stderr,none": 0.004533307758521295
+      },
+      "piqa": {
+        "name": "piqa",
+        "alias": "piqa",
+        "sample_len": 1838,
+        "acc,none": 0.5919477693144722,
+        "acc_stderr,none": 0.011466872778651143,
+        "acc_norm,none": 0.5778019586507073,
+        "acc_norm_stderr,none": 0.01152372892677764
+      }
+    },
+    "Torus 0.3 (500M SFT)": {
+      "wikitext": {
+        "name": "wikitext",
+        "alias": "wikitext",
+        "sample_len": 62,
+        "word_perplexity,none": 47.73546025901163,
+        "word_perplexity_stderr,none": "N/A",
+        "byte_perplexity,none": 2.060400660636426,
+        "byte_perplexity_stderr,none": "N/A",
+        "bits_per_byte,none": 1.0429249077523417,
+        "bits_per_byte_stderr,none": "N/A"
+      },
+      "lambada_openai": {
+        "name": "lambada_openai",
+        "alias": "lambada_openai",
+        "sample_len": 5153,
+        "perplexity,none": 76.82507888721193,
+        "perplexity_stderr,none": 3.9489403271474046,
+        "acc,none": 0.3394139336308946,
+        "acc_stderr,none": 0.00659692597466701
+      },
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 2376,
+        "acc,none": 0.42045454545454547,
+        "acc_stderr,none": 0.01012911427854655,
+        "acc_norm,none": 0.38215488215488214,
+        "acc_norm_stderr,none": 0.009970747281292311
+      },
+      "hellaswag": {
+        "name": "hellaswag",
+        "alias": "hellaswag",
+        "sample_len": 10042,
+        "acc,none": 0.2780322644891456,
+        "acc_stderr,none": 0.004471137333619756,
+        "acc_norm,none": 0.29356701852220674,
+        "acc_norm_stderr,none": 0.004544651976040329
+      },
+      "piqa": {
+        "name": "piqa",
+        "alias": "piqa",
+        "sample_len": 1838,
+        "acc,none": 0.5897714907508161,
+        "acc_stderr,none": 0.011476256036359241,
+        "acc_norm,none": 0.5810663764961915,
+        "acc_norm_stderr,none": 0.01151147311999497
+      }
+    }
+  },
+  "systems": [
+    {
+      "duration_s": 3.593,
+      "total_tokens": 256,
+      "tok_per_s": 71.2,
+      "mean_watts": 258.99,
+      "peak_watts": 272.0,
+      "total_joules": 930.6,
+      "kj_per_1m_tok": 3635.19,
+      "usd_per_1m_tok": 7.75895,
+      "num_power_samples": 22,
+      "label": "Torus 0.3 Base (Full 24L)",
+      "early_exit_rate_pct": 0.0,
+      "usd_per_1m_tok_bs1": 7.76
+    },
+    {
+      "duration_s": 3.083,
+      "total_tokens": 256,
+      "tok_per_s": 83.0,
+      "mean_watts": 260.7,
+      "peak_watts": 277.0,
+      "total_joules": 803.6,
+      "kj_per_1m_tok": 3139.2,
+      "usd_per_1m_tok": 6.65634,
+      "num_power_samples": 20,
+      "label": "Torus 0.3 Base (Early-Exit, conf >= 0.35)",
+      "early_exit_rate_pct": 31.64,
+      "usd_per_1m_tok_bs1": 6.66
+    },
+    {
+      "duration_s": 2.636,
+      "total_tokens": 218,
+      "tok_per_s": 82.7,
+      "mean_watts": 257.58,
+      "peak_watts": 272.0,
+      "total_joules": 679.0,
+      "kj_per_1m_tok": 3114.59,
+      "usd_per_1m_tok": 6.68397,
+      "num_power_samples": 17,
+      "label": "Torus 0.3 SFT (Early-Exit, conf >= 0.35)",
+      "early_exit_rate_pct": 36.7,
+      "usd_per_1m_tok_bs1": 6.68
+    }
+  ]
+}

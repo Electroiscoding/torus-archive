@@ -1,0 +1,157 @@
+{
+  "lm_eval": {
+    "wikitext": {
+      "name": "wikitext",
+      "alias": "wikitext",
+      "sample_len": 62,
+      "word_perplexity,none": 161.87648994373106,
+      "word_perplexity_stderr,none": "N/A",
+      "byte_perplexity,none": 2.588978296546679,
+      "byte_perplexity_stderr,none": "N/A",
+      "bits_per_byte,none": 1.3723828711492958,
+      "bits_per_byte_stderr,none": "N/A"
+    },
+    "lambada_openai": {
+      "name": "lambada_openai",
+      "alias": "lambada_openai",
+      "sample_len": 5153,
+      "perplexity,none": 1720.3353547346173,
+      "perplexity_stderr,none": 111.562430094426,
+      "acc,none": 0.1550553075878129,
+      "acc_stderr,none": 0.005042774317928277
+    },
+    "arc_easy": {
+      "name": "arc_easy",
+      "alias": "arc_easy",
+      "sample_len": 2376,
+      "acc,none": 0.4684343434343434,
+      "acc_stderr,none": 0.0102393176031995,
+      "acc_norm,none": 0.4444444444444444,
+      "acc_norm_stderr,none": 0.010196254838691634
+    },
+    "hellaswag": {
+      "name": "hellaswag",
+      "alias": "hellaswag",
+      "sample_len": 10042,
+      "acc,none": 0.31756622186815375,
+      "acc_stderr,none": 0.004645783048004354,
+      "acc_norm,none": 0.360884285998805,
+      "acc_norm_stderr,none": 0.0047927552358238215
+    },
+    "piqa": {
+      "name": "piqa",
+      "alias": "piqa",
+      "sample_len": 1838,
+      "acc,none": 0.6115342763873776,
+      "acc_stderr,none": 0.011371877593210428,
+      "acc_norm,none": 0.5995647442872688,
+      "acc_norm_stderr,none": 0.01143219488356234
+    }
+  },
+  "som": {
+    "images": 60,
+    "parse_rate_pct": 100.0,
+    "mean_best_iou": 0.2591,
+    "recall_at_0_5_pct": 15.48,
+    "samples": [
+      {
+        "img": "/root/ipc_lab/results/torus04_eval/som_sample_0.jpg",
+        "pred": "[box: 603, 310, 999, 786 | potted plant]\n[box: 597, 434, 999, 999 | potted plant]\n[box: 590, 434, 999, 999 | potted plant]\n[box: 5, 438, 98, 999 | potted plant]\n[box: 5, 438, 91, 999 | potted plant]\n[box: 511, 438"
+      },
+      {
+        "img": "/root/ipc_lab/results/torus04_eval/som_sample_1.jpg",
+        "pred": "[box: 0, 128, 999, 999 | bear]"
+      },
+      {
+        "img": "/root/ipc_lab/results/torus04_eval/som_sample_2.jpg",
+        "pred": "[box: 5, 553, 546, 999 | bed]\n[box: 517, 524, 999, 999 | potted plant]\n[box: 527, 515, 999, 999 | potted plant]\n[box: 527, 515, 999, 999 | book]\n[box: 526, 516, 999, 999 | book]\n[box: 511, 516, 999, 999"
+      }
+    ]
+  },
+  "doc": {
+    "dataset": "the_cauldron/chartqa (unseen)",
+    "samples": 60,
+    "relaxed_acc_pct": 15.0,
+    "examples": [
+      {
+        "q": "Is the value of Favorable 38 in 2015?\nShort answer required.",
+        "gt": "Yes.",
+        "pred": "Yes."
+      },
+      {
+        "q": "In which year the value was 51?\nGive a very brief answer.",
+        "gt": "2014.",
+        "pred": "2006."
+      },
+      {
+        "q": "In which year the Mexican governments campaign against drugs traffickers is making 47 percent progress?\nBe succinct.",
+        "gt": "2012.",
+        "pred": "2007."
+      }
+    ]
+  },
+  "audio": {
+    "asr_clips": 30,
+    "mean_wer": 1.5639,
+    "asr_samples": [
+      {
+        "gt": "Concord returned to its place amidst the tents",
+        "pred": "And the two were so much in love with each other"
+      },
+      {
+        "gt": "The english forwarded to the french baskets of flowers of which they had made a plentiful provision to greet the arrival of the young princess the french in return invited the english to a supper which was to be given the next day",
+        "pred": "And the two were so close together that they could not be easily distinguished from each other they were the same person though they were different in habits and habits the one was a member of the german East German group the other was a member of the german East German group"
+      },
+      {
+        "gt": "Congratulations were poured in upon the princess everywhere during her journey",
+        "pred": "And the two were so close together that they could not help being afraid of each other"
+      }
+    ],
+    "tts_mean_rms": 0.0114,
+    "dual_samples": [
+      {
+        "txt": "Ponter returned to its place amidst the tents",
+        "audio_toks": 228,
+        "rms": 0.0014
+      },
+      {
+        "txt": "The english forwarded to the french baskets of flowers of which they had made a plentiful provision to greet the arrival of the young princess the french in return invited the english to a supper which was to be given the next day",
+        "audio_toks": 195,
+        "rms": 0.054
+      },
+      {
+        "txt": "arbitment were poured in upon the princess everywhere during her journey",
+        "audio_toks": 225,
+        "rms": 0.0505
+      }
+    ]
+  },
+  "systems": [
+    {
+      "duration_s": 2.275,
+      "total_tokens": 256,
+      "tok_per_s": 112.5,
+      "mean_watts": 266.68,
+      "peak_watts": 302.0,
+      "total_joules": 606.8,
+      "kj_per_1m_tok": 2370.21,
+      "usd_per_1m_tok": 4.9131,
+      "num_power_samples": 15,
+      "label": "Torus 0.4 (Full 20L)",
+      "early_exit_rate_pct": 0.0
+    },
+    {
+      "duration_s": 2.09,
+      "total_tokens": 256,
+      "tok_per_s": 122.5,
+      "mean_watts": 259.94,
+      "peak_watts": 274.0,
+      "total_joules": 543.3,
+      "kj_per_1m_tok": 2122.31,
+      "usd_per_1m_tok": 4.51315,
+      "num_power_samples": 14,
+      "label": "Torus 0.4 (Early-Exit, conf >= 0.35)",
+      "early_exit_rate_pct": 25.78
+    }
+  ]
+}

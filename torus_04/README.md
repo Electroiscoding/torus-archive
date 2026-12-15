@@ -19,6 +19,8 @@ datasets:
 
 # Torus 0.4 (495.9M · Quad-Modal Edge Preview)
 
+![Torus 0.4 Banner](./charts/torus_banner.jpg)
+
 **Torus 0.4** is a unified **495.9M-parameter** (`~1.03 GB` `BF16` single `model.safetensors`) quad-modal research model built on **Torus 0.2 (`360.4M`, `10×2` circular blocks, `1024` ctx)** + **`google/siglip-base-patch16-384`** (`2×2` pooled → `144` visual tokens) + **`hubertsiuzdak/snac_24khz`** (`3` RVQ codebooks → `12,288` discrete audio tokens) inside a single `62,608`-token vocabulary.
 
 ---
@@ -44,13 +46,18 @@ datasets:
 
 ### A. Text & Reasoning (`lm-eval==0.4.13`)
 
-| Benchmark | `Torus 0.4` (`495.9M` MM) | `Torus 0.2` Base (`360.4M`) | `Torus 0.3` SFT (`500.4M`) |
-| :--- | ---: | ---: | ---: |
-| `ARC-Easy` (`acc_norm`) ↑ | **44.44%** | **52.74%** | 38.22% |
-| `HellaSwag` (`acc_norm`) ↑ | **36.09%** | **39.37%** | 29.36% |
-| `PIQA` (`acc_norm`) ↑ | **59.96%** | **66.76%** | 58.11% |
-| `WikiText` Word PPL ↓ | 161.88 | **35.18** | 47.74 |
-| `LAMBADA` Acc ↑ | 15.51% | **30.45%** | **33.94%** |
+![lm-eval Benchmarks](./charts/chart_lm_eval.png)
+
+| Model | Params | `ARC-Easy` (`acc_norm`) ↑ | `HellaSwag` (`acc_norm`) ↑ | `PIQA` (`acc_norm`) ↑ | `LAMBADA` Acc ↑ | `WikiText` PPL ↓ |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `Torus 0.1` (Base) | 128.6M | 43.06% | 28.68% | 59.58% | 17.87% | 71.52 |
+| `GPT-2 Small` | 124.4M | 39.90% | 31.23% | 62.73% | 30.80% | 37.79 |
+| `Torus 0.2` (Base) | 360.4M | **52.74%** | 39.37% | **66.76%** | 30.45% | **35.18** |
+| `Torus 0.3` (SFT) | 500.4M | 38.22% | 29.36% | 58.11% | **33.94%** | 47.74 |
+| **`Torus 0.4` (Quad-Modal)** | **495.9M** | **44.44%** | **36.09%** | **59.96%** | 15.51% | 161.88 |
+| `Pythia-410M @ step4000` *(~8.4B)* | 405.3M | 38.76% | 29.19% | 60.77% | 28.55% | 39.92 |
+| `GPT-2 Medium` *(~40B)* | 354.8M | 43.35% | **39.32%** | 66.16% | 41.45% | 27.07 |
+| `OPT-350M` *(180B)* | 331.2M | 40.28% | 36.83% | 64.04% | **46.75%** | **25.48** |
 
 *(Honest note: `Stage 2` trained strictly on masked prompt→answer multimodal pairs + discrete audio tokens without raw document continuation, which improved `ARC-Easy` & `HellaSwag` over `Torus 0.3` while degrading `WikiText` and `LAMBADA`.)*
 
@@ -63,6 +70,8 @@ datasets:
   - **ASR (`mean_wer = 1.5639`):** Limited by `25k` mixed audio clips (`~8k` ASR) in `25k` steps — outputs fluent English rather than exact verbatim transcription.
 
 ### C. Systems & Early-Exit Telemetry (`MI300X amd-smi`, `batch_size = 1`)
+
+![Inference Speed and Energy](./charts/chart_inference_energy.png)
 
 | Mode | Speed (`bs=1`) ↑ | Mean Power | Energy / 1M Tok ↓ | Early-Exit Rate |
 | :--- | ---: | ---: | ---: | ---: |

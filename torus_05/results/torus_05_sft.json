@@ -1,0 +1,26 @@
+{
+  "sft_steps": 400,
+  "sft_tokens": 8715517,
+  "samples": [
+    {
+      "prompt": "Explain why photosynthesis is essential for life on Earth:",
+      "output": "Explain why photosynthesis is essential for life on Earth:\n\nPhotosynthesis is an incredibly important process that allows plants, animals, and microorganisms to produce their own food through the process of photosynthesis. This process involves the conversion of light energy into chemical energy in the form of glucose or other sugars. Photosynthesis is essential for the survival of all living organisms, as it provides the primary source of energy for most cellular processes, including metabolism, growth, and reproduction. Without photosynthesis, life on Earth would be impossible to exist."
+    },
+    {
+      "prompt": "What is the capital of France, and what language is spoken there?",
+      "output": "What is the capital of France, and what language is spoken there?\n\nThe capital of France is Paris, which is located in the center of the country. It has a population of over 1.5 million people living in its city center."
+    },
+    {
+      "prompt": "If Alice has 3 apples and gives 1 to Bob, how many apples does Alice have?",
+      "output": "If Alice has 3 apples and gives 1 to Bob, how many apples does Alice have?\n\nAlice's apple collection is 3."
+    },
+    {
+      "prompt": "Write a Python function is_prime(n) that returns True if n is prime:",
+      "output": "Write a Python function is_prime(n) that returns True if n is prime:\n\n```python\ndef is_prime(n):\n    return n % 2 == 0\n```"
+    },
+    {
+      "prompt": "The main difference between RAM and a hard drive is that",
+      "output": "The main difference between RAM and a hard drive is that RAM is the temporary storage of data, while a hard drive is the permanent storage of data. RAM is used to store data temporarily, while a hard drive is used for permanent storage.\n\nIn summary, RAM is a type of storage that stores data temporarily, while a hard drive is used for permanent storage."
+    }
+  ]
+}
